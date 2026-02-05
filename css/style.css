@@ -1,0 +1,106 @@
+/* Background */
+body {
+    background: #f3f6fb;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header Gradient */
+.app-header {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Card */
+.todo-card {
+    max-width: 650px;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* Task Item */
+.list-group-item {
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.2s ease;
+}
+
+.list-group-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Completed */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Cursor */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* ---------- CUSTOM BUTTONS ---------- */
+
+/* Add Button */
+.custom-add-btn {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.custom-add-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,114,255,0.4);
+}
+
+/* Update Button */
+.custom-update-btn {
+    background: linear-gradient(45deg, #00b09b, #96c93d);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.custom-update-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,176,155,0.4);
+}
+
+/* Clear Button */
+.custom-clear-btn {
+    background: white;
+    border: 2px solid #dc3545;
+    color: #dc3545;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.custom-clear-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .todo-card {
+        padding: 20px;
+    }
+
+    .custom-add-btn,
+    .custom-update-btn,
+    .custom-clear-btn {
+        width: 100%;
+    }
+}
